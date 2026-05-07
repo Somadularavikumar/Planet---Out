@@ -1,0 +1,314 @@
+[
+  {
+    "id": "diet001",
+    "name": "Muscle Building (Bulk)",
+    "goal": "Build maximum muscle mass with controlled fat gain",
+    "calories": 3200,
+    "macros": { "protein": 200, "carbs": 400, "fat": 90 },
+    "color": "#FF6B35",
+    "icon": "💪",
+    "meals": [
+      {
+        "name": "Breakfast (7:00 AM)", "calories": 700,
+        "foods": [
+          {"name": "Oatmeal", "amount": "150g", "calories": 560, "protein": 20, "carbs": 95, "fat": 11},
+          {"name": "Whole Eggs", "amount": "4 eggs", "calories": 280, "protein": 28, "carbs": 2, "fat": 20},
+          {"name": "Banana", "amount": "1 large", "calories": 105, "protein": 1, "carbs": 27, "fat": 0},
+          {"name": "Whole Milk", "amount": "250ml", "calories": 150, "protein": 8, "carbs": 12, "fat": 8}
+        ]
+      },
+      {
+        "name": "Pre-Workout Snack (10:00 AM)", "calories": 400,
+        "foods": [
+          {"name": "Brown Rice Cakes", "amount": "4 pieces", "calories": 140, "protein": 3, "carbs": 30, "fat": 1},
+          {"name": "Peanut Butter", "amount": "2 tbsp", "calories": 190, "protein": 8, "carbs": 6, "fat": 16},
+          {"name": "Whey Protein Shake", "amount": "1 scoop + water", "calories": 120, "protein": 25, "carbs": 3, "fat": 2}
+        ]
+      },
+      {
+        "name": "Lunch (1:00 PM)", "calories": 800,
+        "foods": [
+          {"name": "Chicken Breast", "amount": "250g", "calories": 285, "protein": 55, "carbs": 0, "fat": 6},
+          {"name": "White Rice", "amount": "200g cooked", "calories": 260, "protein": 5, "carbs": 57, "fat": 0},
+          {"name": "Broccoli", "amount": "200g", "calories": 70, "protein": 6, "carbs": 14, "fat": 1},
+          {"name": "Olive Oil", "amount": "1 tbsp", "calories": 120, "protein": 0, "carbs": 0, "fat": 14}
+        ]
+      },
+      {
+        "name": "Post-Workout (4:00 PM)", "calories": 550,
+        "foods": [
+          {"name": "Whey Protein Shake", "amount": "2 scoops + milk", "calories": 300, "protein": 50, "carbs": 15, "fat": 4},
+          {"name": "Sweet Potato", "amount": "200g baked", "calories": 180, "protein": 4, "carbs": 42, "fat": 0},
+          {"name": "Greek Yogurt", "amount": "150g", "calories": 130, "protein": 17, "carbs": 7, "fat": 4}
+        ]
+      },
+      {
+        "name": "Dinner (7:00 PM)", "calories": 650,
+        "foods": [
+          {"name": "Salmon Fillet", "amount": "200g", "calories": 414, "protein": 44, "carbs": 0, "fat": 25},
+          {"name": "Quinoa", "amount": "150g cooked", "calories": 165, "protein": 6, "carbs": 30, "fat": 3},
+          {"name": "Mixed Greens Salad", "amount": "200g", "calories": 35, "protein": 3, "carbs": 6, "fat": 0},
+          {"name": "Avocado", "amount": "half", "calories": 120, "protein": 1, "carbs": 6, "fat": 11}
+        ]
+      },
+      {
+        "name": "Before Bed (9:30 PM)", "calories": 300,
+        "foods": [
+          {"name": "Casein Protein", "amount": "1 scoop + water", "calories": 120, "protein": 25, "carbs": 3, "fat": 1},
+          {"name": "Cottage Cheese", "amount": "200g", "calories": 180, "protein": 24, "carbs": 8, "fat": 5}
+        ]
+      }
+    ],
+    "tips": [
+      "Eat in a 300-500 calorie surplus above maintenance",
+      "Prioritize protein at every meal",
+      "Time carbs around workouts for best performance",
+      "Sleep 8+ hours for maximum muscle protein synthesis",
+      "Track your weight weekly — aim for 0.25-0.5kg gain per week"
+    ],
+    "foods_to_avoid": ["Alcohol", "Highly processed foods", "Excessive sugar", "Trans fats"],
+    "supplements": ["Creatine Monohydrate 5g/day", "Whey Protein", "Multivitamin", "Omega-3 Fish Oil"]
+  },
+  {
+    "id": "diet002",
+    "name": "Fat Loss (Cut)",
+    "goal": "Lose body fat while preserving lean muscle mass",
+    "calories": 2000,
+    "macros": { "protein": 190, "carbs": 175, "fat": 55 },
+    "color": "#4ECDC4",
+    "icon": "🔥",
+    "meals": [
+      {
+        "name": "Breakfast (7:00 AM)", "calories": 400,
+        "foods": [
+          {"name": "Egg Whites", "amount": "6 whites", "calories": 100, "protein": 21, "carbs": 1, "fat": 0},
+          {"name": "Whole Oats", "amount": "80g dry", "calories": 300, "protein": 11, "carbs": 54, "fat": 6},
+          {"name": "Blueberries", "amount": "100g", "calories": 57, "protein": 1, "carbs": 14, "fat": 0},
+          {"name": "Black Coffee", "amount": "1 cup", "calories": 5, "protein": 0, "carbs": 0, "fat": 0}
+        ]
+      },
+      {
+        "name": "Mid-Morning (10:30 AM)", "calories": 250,
+        "foods": [
+          {"name": "Greek Yogurt (0% fat)", "amount": "200g", "calories": 110, "protein": 20, "carbs": 7, "fat": 0},
+          {"name": "Apple", "amount": "1 medium", "calories": 95, "protein": 0, "carbs": 25, "fat": 0},
+          {"name": "Almonds", "amount": "20g", "calories": 120, "protein": 4, "carbs": 4, "fat": 10}
+        ]
+      },
+      {
+        "name": "Lunch (1:00 PM)", "calories": 500,
+        "foods": [
+          {"name": "Chicken Breast (grilled)", "amount": "200g", "calories": 230, "protein": 43, "carbs": 0, "fat": 5},
+          {"name": "Brown Rice", "amount": "120g cooked", "calories": 155, "protein": 3, "carbs": 32, "fat": 1},
+          {"name": "Mixed Vegetables (steamed)", "amount": "300g", "calories": 100, "protein": 7, "carbs": 20, "fat": 0},
+          {"name": "Lemon Juice + Herbs", "amount": "dressing", "calories": 15, "protein": 0, "carbs": 4, "fat": 0}
+        ]
+      },
+      {
+        "name": "Pre/Post Workout (3:30 PM)", "calories": 250,
+        "foods": [
+          {"name": "Whey Protein Shake", "amount": "1 scoop + water", "calories": 120, "protein": 25, "carbs": 3, "fat": 2},
+          {"name": "Banana", "amount": "1 small", "calories": 80, "protein": 1, "carbs": 21, "fat": 0},
+          {"name": "Rice Cakes", "amount": "2 pieces", "calories": 70, "protein": 1, "carbs": 15, "fat": 0}
+        ]
+      },
+      {
+        "name": "Dinner (7:00 PM)", "calories": 450,
+        "foods": [
+          {"name": "White Fish (Cod/Tilapia)", "amount": "200g", "calories": 190, "protein": 38, "carbs": 0, "fat": 3},
+          {"name": "Sweet Potato", "amount": "150g baked", "calories": 130, "protein": 3, "carbs": 30, "fat": 0},
+          {"name": "Large Mixed Salad", "amount": "400g", "calories": 80, "protein": 5, "carbs": 15, "fat": 0},
+          {"name": "Olive Oil + Vinegar Dressing", "amount": "1 tsp", "calories": 40, "protein": 0, "carbs": 0, "fat": 5}
+        ]
+      },
+      {
+        "name": "Evening Snack (9:00 PM)", "calories": 150,
+        "foods": [
+          {"name": "Casein Protein / Cottage Cheese", "amount": "150g", "calories": 130, "protein": 20, "carbs": 6, "fat": 3},
+          {"name": "Cucumber + Celery", "amount": "100g", "calories": 20, "protein": 1, "carbs": 4, "fat": 0}
+        ]
+      }
+    ],
+    "tips": [
+      "Eat in a 300-500 calorie deficit below maintenance",
+      "High protein prevents muscle loss during cutting",
+      "Drink 3-4L of water daily",
+      "Add 30-45 min cardio 3-4x per week",
+      "Track everything with a food diary app",
+      "Refeed once a week with higher carbs to prevent metabolic slowdown"
+    ],
+    "foods_to_avoid": ["Liquid calories (juice, soda)", "White bread", "Desserts", "Fried foods", "Alcohol"],
+    "supplements": ["Whey Protein", "Caffeine/Pre-Workout", "L-Carnitine", "Multivitamin", "Omega-3"]
+  },
+  {
+    "id": "diet003",
+    "name": "Ketogenic Diet",
+    "goal": "Achieve ketosis for fat burning and mental clarity",
+    "calories": 2100,
+    "macros": { "protein": 150, "carbs": 25, "fat": 165 },
+    "color": "#A855F7",
+    "icon": "⚡",
+    "meals": [
+      {
+        "name": "Breakfast (8:00 AM)", "calories": 550,
+        "foods": [
+          {"name": "Whole Eggs", "amount": "4 eggs", "calories": 280, "protein": 28, "carbs": 2, "fat": 20},
+          {"name": "Bacon (uncured)", "amount": "4 strips", "calories": 180, "protein": 12, "carbs": 0, "fat": 14},
+          {"name": "Avocado", "amount": "1 whole", "calories": 240, "protein": 3, "carbs": 12, "fat": 22},
+          {"name": "Butter Coffee (Bulletproof)", "amount": "1 cup", "calories": 120, "protein": 0, "carbs": 0, "fat": 14}
+        ]
+      },
+      {
+        "name": "Lunch (1:00 PM)", "calories": 700,
+        "foods": [
+          {"name": "Ground Beef (80/20)", "amount": "200g", "calories": 490, "protein": 40, "carbs": 0, "fat": 35},
+          {"name": "Cheese (Cheddar)", "amount": "60g", "calories": 240, "protein": 14, "carbs": 1, "fat": 20},
+          {"name": "Spinach Salad", "amount": "200g", "calories": 46, "protein": 6, "carbs": 8, "fat": 0},
+          {"name": "Olive Oil Dressing", "amount": "2 tbsp", "calories": 240, "protein": 0, "carbs": 0, "fat": 28}
+        ]
+      },
+      {
+        "name": "Afternoon Snack (4:00 PM)", "calories": 300,
+        "foods": [
+          {"name": "Macadamia Nuts", "amount": "40g", "calories": 270, "protein": 3, "carbs": 5, "fat": 28},
+          {"name": "String Cheese", "amount": "2 sticks", "calories": 160, "protein": 12, "carbs": 2, "fat": 12}
+        ]
+      },
+      {
+        "name": "Dinner (7:00 PM)", "calories": 700,
+        "foods": [
+          {"name": "Salmon Fillet", "amount": "200g", "calories": 414, "protein": 44, "carbs": 0, "fat": 25},
+          {"name": "Asparagus (roasted)", "amount": "200g", "calories": 50, "protein": 5, "carbs": 9, "fat": 0},
+          {"name": "Butter", "amount": "2 tbsp", "calories": 200, "protein": 0, "carbs": 0, "fat": 23},
+          {"name": "Cream Cheese Sauce", "amount": "2 tbsp", "calories": 100, "protein": 2, "carbs": 1, "fat": 10}
+        ]
+      }
+    ],
+    "tips": [
+      "Keep carbs under 20-30g NET per day",
+      "Drink extra electrolytes (sodium, potassium, magnesium)",
+      "Keto flu is normal first week — push through",
+      "Test ketones with urine strips or breath meter",
+      "Intermittent fasting pairs well with keto",
+      "Adaptation takes 4-6 weeks for peak fat burning"
+    ],
+    "foods_to_avoid": ["All grains (bread, rice, pasta)", "Sugar and sweets", "Most fruit", "Beans/Legumes", "Low-fat products"],
+    "supplements": ["Electrolyte supplement", "MCT Oil", "Magnesium Glycinate", "Vitamin D3 + K2"]
+  },
+  {
+    "id": "diet004",
+    "name": "Maintenance & Performance",
+    "goal": "Maintain weight while optimizing athletic performance",
+    "calories": 2600,
+    "macros": { "protein": 170, "carbs": 320, "fat": 75 },
+    "color": "#22C55E",
+    "icon": "⚖️",
+    "meals": [
+      {
+        "name": "Breakfast (7:30 AM)", "calories": 600,
+        "foods": [
+          {"name": "Greek Yogurt", "amount": "200g", "calories": 130, "protein": 20, "carbs": 8, "fat": 0},
+          {"name": "Granola (low sugar)", "amount": "60g", "calories": 270, "protein": 7, "carbs": 42, "fat": 8},
+          {"name": "Mixed Berries", "amount": "150g", "calories": 70, "protein": 1, "carbs": 16, "fat": 0},
+          {"name": "Scrambled Eggs", "amount": "2 eggs", "calories": 140, "protein": 12, "carbs": 1, "fat": 10}
+        ]
+      },
+      {
+        "name": "Mid-Morning (10:00 AM)", "calories": 350,
+        "foods": [
+          {"name": "Whole Wheat Bread", "amount": "2 slices", "calories": 160, "protein": 8, "carbs": 30, "fat": 2},
+          {"name": "Turkey Breast", "amount": "100g", "calories": 135, "protein": 30, "carbs": 0, "fat": 2},
+          {"name": "Orange", "amount": "1 large", "calories": 80, "protein": 2, "carbs": 20, "fat": 0}
+        ]
+      },
+      {
+        "name": "Lunch (1:00 PM)", "calories": 700,
+        "foods": [
+          {"name": "Chicken Thigh (grilled)", "amount": "200g", "calories": 280, "protein": 38, "carbs": 0, "fat": 15},
+          {"name": "Pasta (whole wheat)", "amount": "180g cooked", "calories": 250, "protein": 9, "carbs": 52, "fat": 2},
+          {"name": "Tomato Sauce", "amount": "150g", "calories": 70, "protein": 3, "carbs": 14, "fat": 1},
+          {"name": "Parmesan", "amount": "20g", "calories": 80, "protein": 7, "carbs": 0, "fat": 5}
+        ]
+      },
+      {
+        "name": "Pre-Workout (3:30 PM)", "calories": 300,
+        "foods": [
+          {"name": "Banana", "amount": "2 medium", "calories": 200, "protein": 2, "carbs": 52, "fat": 0},
+          {"name": "Protein Bar", "amount": "1 bar", "calories": 200, "protein": 20, "carbs": 24, "fat": 7}
+        ]
+      },
+      {
+        "name": "Dinner (7:00 PM)", "calories": 650,
+        "foods": [
+          {"name": "Lean Steak (Sirloin)", "amount": "180g", "calories": 320, "protein": 45, "carbs": 0, "fat": 14},
+          {"name": "Roasted Potatoes", "amount": "200g", "calories": 175, "protein": 4, "carbs": 39, "fat": 0},
+          {"name": "Roasted Vegetables", "amount": "250g", "calories": 120, "protein": 5, "carbs": 24, "fat": 2}
+        ]
+      }
+    ],
+    "tips": [
+      "Eat at maintenance calories (same in as out)",
+      "Adjust carbs based on training volume",
+      "Focus on food quality over quantity",
+      "Stay hydrated — 2.5-3L water daily",
+      "Prioritize sleep and recovery",
+      "Periodic diet breaks every 8-12 weeks"
+    ],
+    "foods_to_avoid": ["Highly processed snacks", "Excess alcohol", "Large amounts of added sugar"],
+    "supplements": ["Creatine", "Multivitamin", "Omega-3", "Protein shake if needed"]
+  },
+  {
+    "id": "diet005",
+    "name": "Plant-Based / Vegan",
+    "goal": "Build muscle and perform athletically on a plant-based diet",
+    "calories": 2800,
+    "macros": { "protein": 160, "carbs": 380, "fat": 75 },
+    "color": "#84CC16",
+    "icon": "🌱",
+    "meals": [
+      {
+        "name": "Breakfast (7:00 AM)", "calories": 650,
+        "foods": [
+          {"name": "Oatmeal with seeds", "amount": "150g dry + chia/hemp", "calories": 580, "protein": 22, "carbs": 95, "fat": 14},
+          {"name": "Plant Protein Shake", "amount": "1 scoop + oat milk", "calories": 180, "protein": 25, "carbs": 12, "fat": 4},
+          {"name": "Peanut Butter", "amount": "1 tbsp", "calories": 95, "protein": 4, "carbs": 3, "fat": 8}
+        ]
+      },
+      {
+        "name": "Lunch (12:30 PM)", "calories": 750,
+        "foods": [
+          {"name": "Lentil & Chickpea Curry", "amount": "400g", "calories": 380, "protein": 28, "carbs": 56, "fat": 6},
+          {"name": "Brown Rice", "amount": "200g cooked", "calories": 215, "protein": 5, "carbs": 44, "fat": 2},
+          {"name": "Naan/Flatbread", "amount": "1 piece", "calories": 150, "protein": 5, "carbs": 30, "fat": 2}
+        ]
+      },
+      {
+        "name": "Snack (3:30 PM)", "calories": 400,
+        "foods": [
+          {"name": "Edamame", "amount": "200g shelled", "calories": 200, "protein": 17, "carbs": 16, "fat": 9},
+          {"name": "Hummus + Veggies", "amount": "100g + 200g", "calories": 200, "protein": 8, "carbs": 26, "fat": 9}
+        ]
+      },
+      {
+        "name": "Dinner (7:00 PM)", "calories": 800,
+        "foods": [
+          {"name": "Tofu (firm, baked)", "amount": "300g", "calories": 240, "protein": 30, "carbs": 6, "fat": 12},
+          {"name": "Tempeh", "amount": "150g", "calories": 295, "protein": 34, "carbs": 16, "fat": 11},
+          {"name": "Stir-fry Vegetables", "amount": "300g", "calories": 100, "protein": 7, "carbs": 20, "fat": 1},
+          {"name": "Soba Noodles", "amount": "150g cooked", "calories": 168, "protein": 8, "carbs": 34, "fat": 0},
+          {"name": "Sesame Oil + Tamari Sauce", "amount": "dressing", "calories": 80, "protein": 1, "carbs": 4, "fat": 7}
+        ]
+      }
+    ],
+    "tips": [
+      "Combine protein sources to get all essential amino acids",
+      "B12 supplementation is essential for vegans",
+      "Eat iron-rich foods with vitamin C for better absorption",
+      "Fortified foods help with calcium and vitamin D",
+      "Plant protein requires slightly higher intake than animal protein",
+      "Soy, quinoa, and buckwheat are complete proteins"
+    ],
+    "foods_to_avoid": ["Processed vegan junk food", "Excess refined carbs", "Low-protein meals"],
+    "supplements": ["Vitamin B12", "Vitamin D3 (vegan)", "Omega-3 (Algae Oil)", "Plant Protein", "Iron (if deficient)", "Zinc"]
+  }
+]

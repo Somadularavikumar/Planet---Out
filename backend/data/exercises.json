@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ex001", "name": "Barbell Bench Press", "category": "Chest", "type": "Strength",
+    "difficulty": "Intermediate", "equipment": "Barbell",
+    "muscles": ["Chest", "Triceps", "Front Deltoids"],
+    "defaultSets": 4, "defaultReps": 8, "restSeconds": 90,
+    "videoId": "rT7DggyJ6ZM",
+    "description": "The king of chest exercises. Lie flat on a bench and press a barbell from chest to full arm extension.",
+    "instructions": ["Lie on bench with eyes under bar", "Grip bar slightly wider than shoulder width", "Unrack bar and lower to lower chest", "Press explosively back to start"],
+    "variations": [
+      {"name": "Incline Bench Press", "sets": 4, "reps": 8, "videoId": "DbFgADa2PL8", "target": "Upper Chest"},
+      {"name": "Decline Bench Press", "sets": 4, "reps": 10, "videoId": "LfyQBUKR8SE", "target": "Lower Chest"},
+      {"name": "Dumbbell Bench Press", "sets": 3, "reps": 12, "videoId": "VmB1G1K7v94", "target": "Chest (full range)"},
+      {"name": "Close-Grip Bench Press", "sets": 3, "reps": 10, "videoId": "nEF0bv2FW94", "target": "Triceps + Chest"},
+      {"name": "Paused Bench Press", "sets": 3, "reps": 5, "videoId": "rT7DggyJ6ZM", "target": "Chest Power"}
+    ]
+  },
+  {
+    "id": "ex002", "name": "Pull-Up", "category": "Back", "type": "Strength",
+    "difficulty": "Intermediate", "equipment": "Pull-up Bar",
+    "muscles": ["Lats", "Biceps", "Rear Deltoids", "Rhomboids"],
+    "defaultSets": 4, "defaultReps": 8, "restSeconds": 90,
+    "videoId": "eGo4IYlbE5g",
+    "description": "The ultimate upper body pulling movement. Hang from a bar and pull yourself up until chin is over bar.",
+    "instructions": ["Hang from bar with overhand grip", "Retract shoulder blades", "Pull elbows down and back", "Lower under control"],
+    "variations": [
+      {"name": "Chin-Up (Supinated)", "sets": 4, "reps": 8, "videoId": "eBNpMbcHLy0", "target": "Biceps + Lats"},
+      {"name": "Wide-Grip Pull-Up", "sets": 3, "reps": 8, "videoId": "eGo4IYlbE5g", "target": "Outer Lats"},
+      {"name": "Neutral-Grip Pull-Up", "sets": 4, "reps": 10, "videoId": "3YvfRx31xDE", "target": "Lats + Biceps"},
+      {"name": "Assisted Pull-Up (Band)", "sets": 4, "reps": 12, "videoId": "maMwvRFOVuo", "target": "Beginner Pull Strength"},
+      {"name": "Weighted Pull-Up", "sets": 4, "reps": 5, "videoId": "9JC1EarioXA", "target": "Advanced Pulling Strength"}
+    ]
+  },
+  {
+    "id": "ex003", "name": "Barbell Back Squat", "category": "Legs", "type": "Strength",
+    "difficulty": "Intermediate", "equipment": "Barbell + Rack",
+    "muscles": ["Quadriceps", "Hamstrings", "Glutes", "Core"],
+    "defaultSets": 4, "defaultReps": 6, "restSeconds": 120,
+    "videoId": "ultWZbUMPL8",
+    "description": "The king of lower body exercises. Bar on upper back, squat until thighs parallel to floor.",
+    "instructions": ["Position bar on upper traps", "Feet shoulder-width apart, toes slightly out", "Break at hips and knees simultaneously", "Drive knees out and squat to depth", "Drive through heels to stand"],
+    "variations": [
+      {"name": "Front Squat", "sets": 4, "reps": 6, "videoId": "m4ytaCJZpl0", "target": "Quads + Core"},
+      {"name": "Goblet Squat", "sets": 3, "reps": 12, "videoId": "MeIiIdhvXT4", "target": "Quads (Beginner Friendly)"},
+      {"name": "Bulgarian Split Squat", "sets": 3, "reps": 10, "videoId": "2C-uNgKwPLE", "target": "Quads + Glutes (Unilateral)"},
+      {"name": "Box Squat", "sets": 4, "reps": 8, "videoId": "ObhiCpz4fGY", "target": "Posterior Chain"},
+      {"name": "Pause Squat", "sets": 3, "reps": 5, "videoId": "ultWZbUMPL8", "target": "Strength + Stability"}
+    ]
+  },
+  {
+    "id": "ex004", "name": "Conventional Deadlift", "category": "Back", "type": "Strength",
+    "difficulty": "Intermediate", "equipment": "Barbell",
+    "muscles": ["Hamstrings", "Glutes", "Lower Back", "Traps", "Forearms"],
+    "defaultSets": 3, "defaultReps": 5, "restSeconds": 180,
+    "videoId": "op9kVnSso6Q",
+    "description": "The most fundamental strength exercise. Lift a loaded barbell from the floor to hip level.",
+    "instructions": ["Bar over mid-foot", "Hip-width stance", "Hinge at hips, grip bar outside legs", "Brace core, chest up", "Push floor away and lock out hips"],
+    "variations": [
+      {"name": "Romanian Deadlift", "sets": 3, "reps": 10, "videoId": "7j-2deCgOSA", "target": "Hamstrings + Glutes"},
+      {"name": "Sumo Deadlift", "sets": 3, "reps": 5, "videoId": "S1tLqSBLZBs", "target": "Hips + Inner Thighs"},
+      {"name": "Trap Bar Deadlift", "sets": 4, "reps": 6, "videoId": "rM0QdDnHFek", "target": "Full Body (Beginner Friendly)"},
+      {"name": "Stiff-Leg Deadlift", "sets": 3, "reps": 10, "videoId": "1uDiW5--rAE", "target": "Hamstrings"},
+      {"name": "Single-Leg Deadlift", "sets": 3, "reps": 8, "videoId": "0N5OKAGJiLY", "target": "Hamstrings + Balance"}
+    ]
+  },
+  {
+    "id": "ex005", "name": "Overhead Press", "category": "Shoulders", "type": "Strength",
+    "difficulty": "Intermediate", "equipment": "Barbell",
+    "muscles": ["Front Deltoids", "Lateral Deltoids", "Triceps", "Upper Traps"],
+    "defaultSets": 4, "defaultReps": 8, "restSeconds": 90,
+    "videoId": "2yjwXTZQDDI",
+    "description": "Press a barbell from shoulder height to overhead. Best shoulder mass builder.",
+    "instructions": ["Bar at shoulder height on rack", "Grip just outside shoulder width", "Brace core, neutral spine", "Press bar in straight line overhead", "Lock out arms at top"],
+    "variations": [
+      {"name": "Dumbbell Shoulder Press", "sets": 4, "reps": 10, "videoId": "qEwKCR5JCog", "target": "Shoulders (fuller ROM)"},
+      {"name": "Arnold Press", "sets": 3, "reps": 12, "videoId": "3ml7BH7mNwQ", "target": "All 3 Deltoid Heads"},
+      {"name": "Push Press", "sets": 4, "reps": 6, "videoId": "iaBVSJm78ko", "target": "Power + Shoulders"},
+      {"name": "Lateral Raise", "sets": 4, "reps": 15, "videoId": "3VcKaXpzqRo", "target": "Lateral Deltoids"},
+      {"name": "Face Pull", "sets": 3, "reps": 15, "videoId": "eIq5CB9JfKE", "target": "Rear Delts + Rotator Cuff"}
+    ]
+  },
+  {
+    "id": "ex006", "name": "Barbell Row", "category": "Back", "type": "Strength",
+    "difficulty": "Intermediate", "equipment": "Barbell",
+    "muscles": ["Lats", "Rhomboids", "Biceps", "Rear Deltoids"],
+    "defaultSets": 4, "defaultReps": 8, "restSeconds": 90,
+    "videoId": "kBWAon7ItDw",
+    "description": "Bent-over row with a barbell. Essential for back thickness and strength.",
+    "instructions": ["Hip hinge to ~45 degrees", "Overhand grip slightly wider than shoulders", "Pull bar to lower chest/navel", "Squeeze shoulder blades at top", "Lower with control"],
+    "variations": [
+      {"name": "Pendlay Row", "sets": 4, "reps": 5, "videoId": "ZaoJSVKPvAo", "target": "Explosive Back Strength"},
+      {"name": "Dumbbell Row", "sets": 3, "reps": 12, "videoId": "roCP6wCXPqo", "target": "Lats (Unilateral)"},
+      {"name": "Cable Row", "sets": 3, "reps": 12, "videoId": "GZbfZ033f74", "target": "Lats + Mid-Back"},
+      {"name": "T-Bar Row", "sets": 4, "reps": 10, "videoId": "j3o7cBEuyls", "target": "Mid-Back Thickness"},
+      {"name": "Meadows Row", "sets": 3, "reps": 12, "videoId": "bxj_QeaxG2g", "target": "Lats (Advanced)"}
+    ]
+  },
+  {
+    "id": "ex007", "name": "Barbell Curl", "category": "Arms", "type": "Strength",
+    "difficulty": "Beginner", "equipment": "Barbell",
+    "muscles": ["Biceps", "Brachialis", "Forearms"],
+    "defaultSets": 3, "defaultReps": 10, "restSeconds": 60,
+    "videoId": "ykJmrZ5v0Oo",
+    "description": "Classic bicep curl with a barbell for maximum bicep mass and strength.",
+    "instructions": ["Stand with barbell in front of thighs", "Underhand shoulder-width grip", "Curl bar to shoulder height", "Squeeze biceps at top", "Lower with full control"],
+    "variations": [
+      {"name": "Dumbbell Curl", "sets": 3, "reps": 12, "videoId": "sAq_ocpRh_I", "target": "Biceps (Unilateral)"},
+      {"name": "Hammer Curl", "sets": 3, "reps": 12, "videoId": "zC3nLlEvin4", "target": "Brachialis + Forearms"},
+      {"name": "Incline Dumbbell Curl", "sets": 3, "reps": 10, "videoId": "soxrZlIl35U", "target": "Long Head Bicep Stretch"},
+      {"name": "Preacher Curl", "sets": 3, "reps": 10, "videoId": "fIWP-FRFNU0", "target": "Short Head Biceps"},
+      {"name": "Cable Curl", "sets": 3, "reps": 15, "videoId": "NFzTWp2qpiE", "target": "Biceps (constant tension)"}
+    ]
+  },
+  {
+    "id": "ex008", "name": "Tricep Dips", "category": "Arms", "type": "Strength",
+    "difficulty": "Beginner", "equipment": "Parallel Bars",
+    "muscles": ["Triceps", "Chest", "Front Deltoids"],
+    "defaultSets": 3, "defaultReps": 12, "restSeconds": 60,
+    "videoId": "wjUmnZH528Y",
+    "description": "Bodyweight dip on parallel bars. Excellent for tricep mass and chest development.",
+    "instructions": ["Grip parallel bars, arms extended", "Lower body by bending elbows", "Keep torso upright for tricep focus", "Lean forward for chest emphasis", "Press back to full extension"],
+    "variations": [
+      {"name": "Bench Dip", "sets": 3, "reps": 15, "videoId": "c3ZGl4pHAFE", "target": "Triceps (Beginner)"},
+      {"name": "Weighted Dip", "sets": 4, "reps": 8, "videoId": "wjUmnZH528Y", "target": "Advanced Tricep Strength"},
+      {"name": "Tricep Pushdown (Cable)", "sets": 3, "reps": 15, "videoId": "2-LAMcpzODU", "target": "Triceps (Isolation)"},
+      {"name": "Skull Crusher", "sets": 3, "reps": 10, "videoId": "d_KZxkY_0cM", "target": "Long Head Tricep"},
+      {"name": "Overhead Tricep Extension", "sets": 3, "reps": 12, "videoId": "YbX7Wd8jQ-U", "target": "Long Head Tricep Stretch"}
+    ]
+  },
+  {
+    "id": "ex009", "name": "Plank", "category": "Core", "type": "Endurance",
+    "difficulty": "Beginner", "equipment": "None",
+    "muscles": ["Core", "Transverse Abdominis", "Obliques", "Glutes"],
+    "defaultSets": 3, "defaultReps": 1, "restSeconds": 45,
+    "videoId": "ASdvN_XEl_c",
+    "description": "Isometric core exercise. Hold body in straight line from head to heels.",
+    "instructions": ["Forearms and toes on floor", "Body in straight line", "Core braced, glutes squeezed", "Hold position", "Breathe steadily throughout"],
+    "variations": [
+      {"name": "Side Plank", "sets": 3, "reps": 1, "videoId": "K2VljzCC16g", "target": "Obliques"},
+      {"name": "RKC Plank", "sets": 3, "reps": 1, "videoId": "ASdvN_XEl_c", "target": "Deep Core (Advanced)"},
+      {"name": "Plank with Shoulder Taps", "sets": 3, "reps": 20, "videoId": "LEZq7QcCezI", "target": "Core + Anti-Rotation"},
+      {"name": "Ab Wheel Rollout", "sets": 3, "reps": 8, "videoId": "lVvJ6MBnOAg", "target": "Full Core (Advanced)"},
+      {"name": "Hollow Body Hold", "sets": 3, "reps": 1, "videoId": "LlDNef_Ztsc", "target": "Core (Gymnastics)"}
+    ]
+  },
+  {
+    "id": "ex010", "name": "Running", "category": "Cardio", "type": "Cardio",
+    "difficulty": "Beginner", "equipment": "None",
+    "muscles": ["Cardiovascular System", "Legs", "Core"],
+    "defaultSets": 1, "defaultReps": 1, "restSeconds": 0,
+    "videoId": "kVnyY17VS9Y",
+    "description": "Steady-state or interval running for cardiovascular health and fat loss.",
+    "instructions": ["Warm up with 5min walk", "Land with midfoot under center of gravity", "Maintain upright posture", "Arms at 90 degrees, relaxed", "Breathe rhythmically"],
+    "variations": [
+      {"name": "HIIT Sprints (30/30)", "sets": 10, "reps": 1, "videoId": "ml6cT4AZdqI", "target": "Fat Burning + Speed"},
+      {"name": "Incline Treadmill Walk", "sets": 1, "reps": 1, "videoId": "1Y78if0hQ7c", "target": "Fat Burning (Low Impact)"},
+      {"name": "Jump Rope", "sets": 5, "reps": 1, "videoId": "1BZM2Vre5oc", "target": "Cardio + Coordination"},
+      {"name": "Rowing Machine", "sets": 1, "reps": 1, "videoId": "zBRBQZ7J4Bk", "target": "Full Body Cardio"},
+      {"name": "Cycling / Bike", "sets": 1, "reps": 1, "videoId": "sFkJAcvaBn0", "target": "Low-Impact Cardio"}
+    ]
+  },
+  {
+    "id": "ex011", "name": "Hip Thrust", "category": "Legs", "type": "Strength",
+    "difficulty": "Beginner", "equipment": "Barbell + Bench",
+    "muscles": ["Glutes", "Hamstrings", "Hip Flexors"],
+    "defaultSets": 4, "defaultReps": 12, "restSeconds": 75,
+    "videoId": "Zp26q4BY5HE",
+    "description": "Best glute isolation exercise. Upper back on bench, drive hips up explosively.",
+    "instructions": ["Upper back against bench edge", "Bar across hip crease with pad", "Feet flat, hip-width apart", "Drive hips up to full extension", "Squeeze glutes hard at top"],
+    "variations": [
+      {"name": "Bodyweight Hip Thrust", "sets": 3, "reps": 20, "videoId": "Zp26q4BY5HE", "target": "Glutes (Beginner)"},
+      {"name": "Single-Leg Hip Thrust", "sets": 3, "reps": 12, "videoId": "ALMk3-9f_hU", "target": "Glutes (Unilateral)"},
+      {"name": "Sumo Squat to Stand", "sets": 3, "reps": 15, "videoId": "VzspNbCGRkc", "target": "Hips + Glutes"},
+      {"name": "Cable Glute Kickback", "sets": 3, "reps": 15, "videoId": "CEr5-ClaLHk", "target": "Glutes (Isolation)"},
+      {"name": "Romanian DL (Glute Focus)", "sets": 3, "reps": 10, "videoId": "7j-2deCgOSA", "target": "Glutes + Hamstrings"}
+    ]
+  },
+  {
+    "id": "ex012", "name": "Push-Up", "category": "Chest", "type": "Strength",
+    "difficulty": "Beginner", "equipment": "None",
+    "muscles": ["Chest", "Triceps", "Front Deltoids", "Core"],
+    "defaultSets": 3, "defaultReps": 15, "restSeconds": 60,
+    "videoId": "IODxDxX7oi4",
+    "description": "The fundamental pushing movement. No equipment needed, scalable for all levels.",
+    "instructions": ["Hands slightly wider than shoulders", "Body in straight line", "Lower chest to floor", "Keep elbows at 45 degrees", "Press explosively to start"],
+    "variations": [
+      {"name": "Wide-Grip Push-Up", "sets": 3, "reps": 15, "videoId": "IODxDxX7oi4", "target": "Outer Chest"},
+      {"name": "Diamond Push-Up", "sets": 3, "reps": 12, "videoId": "J0DXGy0So3Y", "target": "Triceps + Inner Chest"},
+      {"name": "Pike Push-Up", "sets": 3, "reps": 10, "videoId": "sposDXWEB0A", "target": "Shoulders"},
+      {"name": "Archer Push-Up", "sets": 3, "reps": 8, "videoId": "za-7mNNEhkM", "target": "Chest + Balance (Advanced)"},
+      {"name": "Plyometric Push-Up", "sets": 3, "reps": 8, "videoId": "Ehh1lkKbKOQ", "target": "Explosive Power"}
+    ]
+  }
+]

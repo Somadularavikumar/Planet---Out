@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🌍 Planet Out — Beyond Your Limits</title>
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#ff6b35" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Planet Out" />
+<link rel="apple-touch-icon" href="icon.svg" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+
+  <!-- Sidebar Nav -->
+  <nav id="sidebar">
+    <div class="logo">
+      <div class="logo-planet">🌍</div>
+      <div class="logo-text">PLANET<br>OUT</div>
+      <div class="logo-sub">BEYOND YOUR LIMITS</div>
+      <div class="logo-bar"></div>
+    </div>
+    <div class="nav-items">
+      <a href="#" class="nav-item active" data-page="dashboard">
+        <span class="nav-icon">⚡</span><span class="nav-label">Dashboard</span>
+        <span class="nav-dot"></span>
+      </a>
+      <a href="#" class="nav-item" data-page="exercises">
+        <span class="nav-icon">🏋️</span><span class="nav-label">Exercises</span>
+      </a>
+      <a href="#" class="nav-item" data-page="workouts">
+        <span class="nav-icon">🔥</span><span class="nav-label">Workouts</span>
+      </a>
+      <a href="#" class="nav-item" data-page="diet">
+        <span class="nav-icon">🍱</span><span class="nav-label">Diet Plans</span>
+      </a>
+      <a href="#" class="nav-item" data-page="progress">
+        <span class="nav-icon">📊</span><span class="nav-label">Progress</span>
+      </a>
+    </div>
+    <div class="nav-level">
+      <div style="font-size:1.5rem;margin-bottom:4px">🏆</div>
+      <div style="font-size:.7rem;color:#94a3b8;font-weight:700">CURRENT LEVEL</div>
+      <div id="warrior-level" class="level-badge">WARRIOR</div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content"></main>
+
+  <!-- Anime Character Widget -->
+  <div id="character-widget">
+    <div id="char-tip" class="char-tip hidden"></div>
+    <div id="char-series-badge" class="char-series-badge">NARUTO</div>
+    <div id="char-mood-text" class="char-mood">Believe it!</div>
+
+    <div class="char-switch-row">
+      <button class="char-arrow-btn" onclick="prevChar()" title="Previous character">◀</button>
+
+      <div id="char-display" class="char-display" onclick="toggleCharTip()">
+        <!-- SVG rendered by JS -->
+      </div>
+
+      <button class="char-arrow-btn" onclick="nextChar()" title="Next character">▶</button>
+    </div>
+
+    <div id="char-name-label" class="char-name-label">NARUTO UZUMAKI</div>
+    <div id="char-power" class="char-power">PWR: <span id="power-val">9,001</span></div>
+  </div>
+
+  <!-- Rest Timer -->
+  <div id="rest-timer" class="rest-timer hidden">
+    <div style="font-size:.7rem;color:#94a3b8;font-weight:700;margin-bottom:4px">REST TIME</div>
+    <div id="timer-count" class="timer-count">60</div>
+    <div class="timer-bar-wrap"><div id="timer-bar" class="timer-bar"></div></div>
+    <button onclick="cancelTimer()" style="font-size:.65rem;color:#64748b;background:none;border:none;cursor:pointer;margin-top:4px">Skip</button>
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div id="modal-backdrop" class="modal-backdrop hidden" onclick="closeModal()"></div>
+<div id="modal-container"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+</script>
+</body>
+</html>

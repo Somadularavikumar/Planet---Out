@@ -1,0 +1,21 @@
+{
+  "name": "Planet Out — Beyond Your Limits",
+  "short_name": "Planet Out",
+  "description": "Anime fitness tracker — workouts, diet plans, progress tracking",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07070f",
+  "theme_color": "#ff6b35",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["fitness", "health", "sports"],
+  "lang": "en"
+}
